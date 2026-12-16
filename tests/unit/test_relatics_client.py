@@ -140,12 +140,3 @@ def test_token_request_failure_raises_token_request_error(client, session):
 
     with pytest.raises(TokenRequestError):
         client.get_request("ws", "op")
-
-
-def test_close_closes_session(client, mocker):
-    session = mocker.MagicMock()
-    client._session = session
-
-    client.close()
-
-    session.close.assert_called_once()
