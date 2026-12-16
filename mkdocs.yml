@@ -19,9 +19,10 @@ plugins:
 nav:
   - Home: index.md
   - Getting Started:
-    - Introduction: getting_started/index.md
-    - Installation: getting_started/installation.md
-    - Setting up Relatics: getting_started/settinguprelatics.md
+      - Introduction: getting_started/index.md
+      - Installation: getting_started/installation.md
+      - Setting up Relatics: getting_started/settinguprelatics.md
   - Relatics Extractor: extraction_service.md
   - Relatics Client: client.md
   - XML parser: xml_parser.md
+  - Troubleshooting: troubleshooting.md
